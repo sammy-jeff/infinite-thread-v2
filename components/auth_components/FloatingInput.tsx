@@ -6,7 +6,7 @@ interface InputProps extends InputHTMLAttributes<HTMLInputElement>{
   className?:string;
   val?:any;
   onChange?:any,
-  htmlFor:string
+  htmlFor?:string
   children?:ReactNode
 }
 const FloatingLabelInput:FC<InputProps> = ({ label,className,val,onChange,children, htmlFor,...props}) => {

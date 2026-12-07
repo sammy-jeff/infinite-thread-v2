@@ -295,7 +295,7 @@ if (media.length > 0) {
 
  
 // // Revalidate paths
-    revalidateTag('comments')
+    revalidateTag('comments', 'max')
     
     // revalidatePath(pathname,'layout')
 // revalidatePath('/home');

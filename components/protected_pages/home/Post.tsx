@@ -120,26 +120,26 @@ const PostMain = ({ post }: { post: Post }) => {
           >
             {post.media.map((med, i) => (
               <div key={med?.id}>
-                {med?.media_type.startsWith('image') && (
+                {med?.media_type?.startsWith('image') && med?.url && (
                   <div
                     className={`relative w-full ${
                       post.media.length === 3 && i === 2 ? 'col-span-2' : 'h-[150px]'
                     }`}
                   >
                     <Image
-                      src={med?.url}
+                      src={med.url}
                       fill
                       alt="post_image"
                       className="h-full w-full object-cover"
                       loading="lazy"
                       placeholder='blur'
-                      blurDataURL={med?.url}
+                      blurDataURL={med.url}
                     />
                   </div>
                 )}
-                {med.media_type.startsWith('video') && (
+                {med?.media_type?.startsWith('video') && med?.url && (
                   <video
-                    src={med?.url}
+                    src={med.url}
                     controls
                     className={`w-full object-cover ${
                       post.media.length === 3 && i === 2 ? 'col-span-2' : 'h-[250px]'

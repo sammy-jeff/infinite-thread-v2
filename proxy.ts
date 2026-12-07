@@ -2,8 +2,8 @@ import { type NextRequest } from 'next/server'
 import { middleware as mid } from './utils/supabase/middleware'
 
 
-export async function middleware(request: NextRequest) {
-  
+export async function proxy(request: NextRequest) {
+
   return await mid(request)
 }
 

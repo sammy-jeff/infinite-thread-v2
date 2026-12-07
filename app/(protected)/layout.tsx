@@ -4,7 +4,7 @@ import { createClient } from '@/utils/supabase/server'
 import FollowSuggestion from '@/components/protected_pages/FollowSuggestion'
 import SuggestionsContainer from '@/components/protected_pages/SuggestionsContainer'
 
-const ProtectedLayout =async ({children}:{children:ReactNode,postmodal:ReactNode}) => {
+const ProtectedLayout =async ({children}:{children:ReactNode}) => {
   const supabase =await createClient()
   const {data,error} = await supabase.auth.getUser()
    
